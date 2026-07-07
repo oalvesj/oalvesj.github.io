@@ -8,6 +8,14 @@
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.10.2/lottie.min.js"></script>
+    <style>
+        /* Garante o cursor "mãozinha" nos cards que têm link */
+        .skill-card-link,
+        .skill-card-link .skill-card,
+        a.skill-card {
+            cursor: pointer;
+        }
+    </style>
 </head>
 <body>
 
@@ -99,7 +107,10 @@
             <h3>Web Foundations</h3>
             <div class="skills-grid">
                 <div class="skill-card"><i class="fab fa-html5"></i><h4>HTML</h4></div>
-                <div class="skill-card"><i class="fab fa-css3-alt"></i><h4>CSS</h4></div>
+                <!-- LINK CSS -->
+                <a href="https://www.linkedin.com/in/osni-a-8429b01a6/overlay/Certifications/1039184975/treasury/?profileId=ACoAADAzi7IBXTDuEKQF8GRia8GnqvgCQbm0S9s" target="_blank" class="skill-card-link">
+                    <div class="skill-card"><i class="fab fa-css3-alt"></i><h4>CSS</h4></div>
+                </a>
                 <div class="skill-card"><i class="fab fa-bootstrap"></i><h4>Bootstrap</h4></div>
             </div>
         </div>
@@ -135,9 +146,16 @@
         <div class="skills-category">
             <h3>Python Ecosystem</h3>
             <div class="skills-grid">
-                <div class="skill-card"><i class="fab fa-python"></i><h4>Python</h4></div>
+                <!-- LINK PYTHON -->
+                <a href="https://www.linkedin.com/in/osni-a-8429b01a6/overlay/Certifications/1766366299/treasury/?profileId=ACoAADAzi7IBXTDuEKQF8GRia8GnqvgCQbm0S9s" target="_blank" class="skill-card-link">
+                    <div class="skill-card"><i class="fab fa-python"></i><h4>Python</h4></div>
+                </a>
                 <div class="skill-card"><i class="fas fa-leaf"></i><h4>Django</h4></div>
                 <div class="skill-card"><i class="fas fa-bolt"></i><h4>FastAPI</h4></div>
+                <!-- LINK FLASK (framework web Python, colocado junto dos outros frameworks) -->
+                <a href="https://www.linkedin.com/in/osni-a-8429b01a6/overlay/Certifications/1038439918/treasury/?profileId=ACoAADAzi7IBXTDuEKQF8GRia8GnqvgCQbm0S9s" target="_blank" class="skill-card-link">
+                    <div class="skill-card"><i class="fas fa-flask"></i><h4>Flask</h4></div>
+                </a>
                 <div class="skill-card"><i class="fas fa-calculator"></i><h4>NumPy</h4></div>
                 <div class="skill-card"><i class="fas fa-table"></i><h4>Pandas</h4></div>
                 <div class="skill-card"><i class="fas fa-chart-line"></i><h4>Matplotlib</h4></div>
@@ -192,7 +210,10 @@
             <div class="skills-category">
                 <h3>Tools</h3>
                 <div class="skills-grid">
-                    <div class="skill-card"><i class="fab fa-git-alt"></i><h4>Git</h4></div>
+                    <!-- LINK GIT -->
+                    <a href="https://www.linkedin.com/in/osni-a-8429b01a6/overlay/Certifications/1766886061/treasury/?profileId=ACoAADAzi7IBXTDuEKQF8GRia8GnqvgCQbm0S9s" target="_blank" class="skill-card-link">
+                        <div class="skill-card"><i class="fab fa-git-alt"></i><h4>Git</h4></div>
+                    </a>
                     <div class="skill-card"><i class="fab fa-github"></i><h4>GitHub</h4></div>
                     <div class="skill-card"><i class="fas fa-upload"></i><h4>FileZilla</h4></div>
                     <div class="skill-card"><i class="fab fa-linux"></i><h4>Linux</h4></div>
