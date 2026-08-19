@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Osni Alves - Portfólio</title>
+    <link rel="icon" type="image/png" href="logo-oaj.png">
+    <link rel="stylesheet" href="styles_v1.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.10.2/lottie.min.js"></script>
+    <style>
+        /* Garante o cursor "mãozinha" nos cards que têm link */
+        .skill-card-link,
+        .skill-card-link .skill-card,
+        a.skill-card {
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <div class="logo">
+            <a href="#home"><img src="logo-oaj.png" alt="Logo Osni Alves"></a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#sobre">About</a></li>
+                <li><a href="#linguagens">Full Stack</a></li>
+                <li><a href="#vibe-coding">Vibe Coding</a></li>
+                <li><a href="#environment">DevOps</a></li>
+                <li><a href="#design-audiovisual">Multimedia</a></li>
+                <!-- ALTERAÇÃO 1: Link aponta para secção de contacto no próprio site -->
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="social-links">
+            <a href="https://www.linkedin.com/in/osni-a-8429b01a6/" target="_blank"><i class="fab fa-linkedin"></i></a>
+            <a href="https://github.com/oalvesj" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://www.behance.net/osnialves" target="_blank"><i class="fab fa-behance"></i></a>
+        </div>
+        <div class="theme-toggle">
+            <button id="theme-toggle-btn">
+                <i class="fas fa-sun"></i>
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+        <div class="menu-toggle">
+            <button id="menu-toggle-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </div>
+</header>
+
+<!-- Seção Home -->
+<section id="home" class="hero-section">
+    <div class="container hero-flex">
+        <div class="hero-content">
+            <h1>Hello, I am <span>Osni Alves</span></h1>
+            <h2>Welcome to my page.</h2>
+            <p>It's a pleasure to have you here.</p>
+            <div class="hero-buttons">
+                <div class="button-row">
+                    <a href="https://lnkd.in/p/d_hCFJaw" class="btn btn-primary" target="_blank">Full Stack</a>
+                    <a href="https://lnkd.in/p/drYASYjf" class="btn btn-secondary" target="_blank">Multimedia</a>
+                </div>
+                <div class="button-row">
+                    <a href="https://lnkd.in/p/dtZPv5Np" class="btn btn-primary" target="_blank">Business Journalist</a>
+                </div>
+            </div>
+        </div>
+            <div class="hero-animation">
+                <div id="lottie-animation" style="width: 350px; height: 350px;"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção About -->
+    <section id="sobre" class="about-section">
+        <div class="container about-flex">
+            <div class="about-image">
+                <img src="oaj_site_14.webp" alt="Osni Alves">
+            </div>
+            <div class="about-text">
+        <h2 class="section-title">About</h2>
+            <h3>Versatility</h3>
+            <p>I'm a tech professional with a strong analytical background — and my career path reflects that combination.
+            Since January 2026, I've been working as a Full Stack Web Developer at a European health tech company, building and maintaining software used by medical clinics. My stack is centered on PHP, SQL Server, and JavaScript. Beyond writing code, my role involves understanding clinical workflows, translating business requirements into technical solutions — from patient records to tablet-based digital signature processes — and integrating with legacy desktop systems. I also incorporate AI-assisted development into my engineering routine to accelerate delivery.</p>
+            <p>I'm currently completing two Technological Specialization Courses (CETs) in Portugal — IT Programming and Multimedia.</p>
+            </div>
+    </div>
+    </section>
+
+    <!-- Full Stack Development -->
+    <!-- Full Stack Development -->
+<section id="linguagens" class="skills-section">
+    <div class="container">
+        <h2 class="section-title">Full Stack Development</h2>
+
+        <!-- Web Foundations -->
+        <div class="skills-category">
+            <h3>Web Foundations</h3>
+            <div class="skills-grid">
+                <div class="skill-card"><i class="fab fa-html5"></i><h4>HTML</h4></div>
+                <!-- LINK CSS -->
+                <a href="https://www.linkedin.com/in/osni-a-8429b01a6/overlay/Certifications/1039184975/treasury/?profileId=ACoAADAzi7IBXTDuEKQF8GRia8GnqvgCQbm0S9s" target="_blank" class="skill-card-link">
+                    <div class="skill-card"><i class="fab fa-css3-alt"></i><h4>CSS</h4></div>
+                </a>
+                <div class="skill-card"><i class="fab fa-bootstrap"></i><h4>Bootstrap</h4></div>
+            </div>
+        </div>
+
+        <!-- JavaScript Ecosystem -->
+<div class="skills-category">
+    <h3>JavaScript Ecosystem</h3>
+    <div class="skills-grid">
+        <div class="skill-card"><i class="fab fa-js"></i><h4>JavaScript</h4></div>
+        <div class="skill-card"><i class="fab fa-js-square"></i><h4>TypeScript</h4></div>
+        <div class="skill-card"><i class="fab fa-js"></i><h4>jQuery</h4></div>
+        <div class="skill-card"><i class="fab fa-react"></i><h4>React</h4></div>
+        <div class="skill-card"><i class="fab fa-react"></i><h4>Next.JS</h4></div>
+        <div class="skill-card"><i class="fab fa-node-js"></i><h4>Node.JS</h4></div>
+        <div class="skill-card"><i class="fas fa-server"></i><h4>Express</h4></div>
+        <div class="skill-card"><i class="fas fa-bolt"></i><h4>Fastify</h4></div>
+        <div class="skill-card"><i class="fas fa-sync-alt"></i><h4>Ajax</h4></div>
+        <div class="skill-card"><i class="fas fa-file-code"></i><h4>JSON</h4></div>
+    </div>
+</div>
+        <!-- PHP Ecosystem -->
+        <div class="skills-category">
+            <h3>PHP Ecosystem</h3>
+            <div class="skills-grid">
+                <div class="skill-card"><i class="fab fa-php"></i><h4>PHP</h4></div>
+                <div class="skill-card"><i class="fab fa-laravel"></i><h4>Laravel</h4></div>
+                <div class="skill-card"><i class="fas fa-database"></i><h4>PDO</h4></div>
+                <div class="skill-card"><i class="fas fa-box"></i><h4>Composer</h4></div>
+            </div>
+        </div>
+
+        <!-- Python Ecosystem -->
+        <div class="skills-category">
+            <h3>Python Ecosystem</h3>
+            <div class="skills-grid">
+                <!-- LINK PYTHON -->
+                <a href="https://www.linkedin.com/in/osni-a-8429b01a6/overlay/Certifications/1766366299/treasury/?profileId=ACoAADAzi7IBXTDuEKQF8GRia8GnqvgCQbm0S9s" target="_blank" class="skill-card-link">
+                    <div class="skill-card"><i class="fab fa-python"></i><h4>Python</h4></div>
+                </a>
+                <div class="skill-card"><i class="fas fa-leaf"></i><h4>Django</h4></div>
+                <div class="skill-card"><i class="fas fa-bolt"></i><h4>FastAPI</h4></div>
+                <!-- LINK FLASK (framework web Python, colocado junto dos outros frameworks) -->
+                <a href="https://www.linkedin.com/in/osni-a-8429b01a6/overlay/Certifications/1038439918/treasury/?profileId=ACoAADAzi7IBXTDuEKQF8GRia8GnqvgCQbm0S9s" target="_blank" class="skill-card-link">
+                    <div class="skill-card"><i class="fas fa-flask"></i><h4>Flask</h4></div>
+                </a>
+                <div class="skill-card"><i class="fas fa-calculator"></i><h4>NumPy</h4></div>
+                <div class="skill-card"><i class="fas fa-table"></i><h4>Pandas</h4></div>
+                <div class="skill-card"><i class="fas fa-chart-line"></i><h4>Matplotlib</h4></div>
+                <div class="skill-card"><i class="fas fa-draw-polygon"></i><h4>Turtle</h4></div>
+                <div class="skill-card"><i class="fas fa-gamepad"></i><h4>Pygame</h4></div>
+            </div>
+        </div>
+
+        <!-- Databases -->
+        <!-- Databases -->
+<div class="skills-category">
+    <h3>Databases</h3>
+    <div class="skills-grid">
+        <div class="skill-card"><i class="fas fa-database"></i><h4>SQL Server</h4></div>
+        <div class="skill-card"><i class="fas fa-database"></i><h4>MySQL</h4></div>
+        <div class="skill-card"><i class="fas fa-database"></i><h4>SQLite3</h4></div>
+        <div class="skill-card"><i class="fas fa-database"></i><h4>PostgreSQL</h4></div>
+        <div class="skill-card"><i class="fas fa-layer-group"></i><h4>Prisma</h4></div>
+    </div>
+</div>
+    </div>
+</section>
+
+    <!-- Vibe Coding -->
+    <section id="vibe-coding" class="skills-section">
+        <div class="container">
+            <h2 class="section-title">Vibe Coding</h2>
+            <div class="skills-category">
+                <h3>AI-Assisted Development & Low Code</h3>
+                <div class="skills-grid">
+                    <a href="https://www.linkedin.com/posts/activity-7431443918375874560-0fWS?utm_source=share&utm_medium=member_desktop&rcm=ACoAADAzi7IBXTDuEKQF8GRia8GnqvgCQbm0S9s" target="_blank" class="skill-card-link">
+                        <div class="skill-card"><i class="fab fa-wordpress"></i><h4>WordPress</h4></div>
+                    </a>
+                    <div class="skill-card"><i class="fas fa-puzzle-piece"></i><h4>Elementor</h4></div>
+                    <div class="skill-card"><i class="fab fa-wordpress"></i><h4>WooCommerce</h4></div>
+                    <div class="skill-card"><i class="fas fa-robot"></i><h4>Claude AI</h4></div>
+                    <div class="skill-card"><i class="fas fa-robot"></i><h4>ChatGPT</h4></div>
+                    <div class="skill-card"><i class="fas fa-robot"></i><h4>Manus AI</h4></div>
+                    <div class="skill-card"><i class="fas fa-robot"></i><h4>Gemini</h4></div>
+                    <div class="skill-card"><i class="fas fa-code"></i><h4>Cursor</h4></div>
+                    <div class="skill-card"><i class="fas fa-project-diagram"></i><h4>n8n</h4></div>
+                    <div class="skill-card"><i class="fas fa-bolt"></i><h4>Zapier</h4></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Development Environment -->
+    <section id="environment" class="skills-section">
+        <div class="container">
+            <h2 class="section-title">DevOps & Tooling</h2>
+            <div class="skills-category">
+                <h3>Tools</h3>
+                <div class="skills-grid">
+                    <!-- LINK GIT -->
+                    <a href="https://www.linkedin.com/in/osni-a-8429b01a6/overlay/Certifications/1766886061/treasury/?profileId=ACoAADAzi7IBXTDuEKQF8GRia8GnqvgCQbm0S9s" target="_blank" class="skill-card-link">
+                        <div class="skill-card"><i class="fab fa-git-alt"></i><h4>Git</h4></div>
+                    </a>
+                    <div class="skill-card"><i class="fab fa-github"></i><h4>GitHub</h4></div>
+                    <div class="skill-card"><i class="fas fa-upload"></i><h4>FileZilla</h4></div>
+                    <div class="skill-card"><i class="fab fa-linux"></i><h4>Linux</h4></div>
+                    <div class="skill-card"><i class="fas fa-terminal"></i><h4>PowerShell</h4></div>
+                    <div class="skill-card"><i class="fas fa-code"></i><h4>VS Code</h4></div>
+                    <div class="skill-card"><i class="fab fa-microsoft"></i><h4>Visual Studio</h4></div>
+                    <div class="skill-card"><i class="fas fa-server"></i><h4>Laragon</h4></div>
+                    <div class="skill-card"><i class="fas fa-globe"></i><h4>IIS</h4></div>
+                    <div class="skill-card"><i class="fab fa-docker"></i><h4>Docker</h4></div>
+                    <div class="skill-card"><i class="fas fa-book"></i><h4>Jupyter Notebook</h4></div>
+                    <div class="skill-card"><i class="fab fa-google"></i><h4>Google Colab</h4></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Design & Audiovisual -->
+    <section id="design-audiovisual" class="skills-section">
+        <div class="container">
+            <h2 class="section-title">Design & Audiovisual</h2>
+            <div class="skills-category">
+                <div class="skills-grid">
+                    <div class="skill-card"><i class="fas fa-pencil-alt"></i><h4>Illustrator</h4></div>
+                    <a href="https://www.linkedin.com/feed/update/urn:li:activity:7441810053935955968/" target="_blank" class="skill-card">
+                    <i class="fas fa-paint-brush"></i>
+                    <h4>Photoshop</h4></a>
+                    <div class="skill-card"><i class="fas fa-file-alt"></i><h4>InDesign</h4></div>
+                    <div class="skill-card"><i class="fas fa-camera-retro"></i><h4>Lightroom</h4></div>
+                    <div class="skill-card"><i class="fas fa-film"></i><h4>Premiere</h4></div>
+                    <div class="skill-card"><i class="fas fa-vector-square"></i><h4>Inkscape</h4></div>
+                    <div class="skill-card"><i class="fab fa-figma"></i><h4>Figma</h4></div>
+                    <div class="skill-card"><i class="fas fa-envelope"></i><h4>MailChimp</h4></div>
+                    <div class="skill-card"><i class="fas fa-cube"></i><h4>Blender</h4></div>
+                    <div class="skill-card"><i class="fas fa-film"></i><h4>DaVinci Resolve</h4></div>
+                    <div class="skill-card"><i class="fas fa-cut"></i><h4>CapCut</h4></div>
+                    <div class="skill-card"><i class="fas fa-palette"></i><h4>Krita</h4></div>
+                    <div class="skill-card"><i class="fas fa-horse"></i><h4>Cavalry</h4></div>
+                    <div class="skill-card"><i class="fas fa-swatchbook"></i><h4>Canva</h4></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CAD/CAM/CNC -->
+    <section id="cad-cam-cnc" class="skills-section">
+        <div class="container">
+            <h2 class="section-title">CAD/CAM/CNC</h2>
+            <div class="skills-category">
+                <div class="skills-grid">
+                    <a href="https://lnkd.in/p/dZmuuJYW" target="_blank" class="skill-card-link">
+                        <div class="skill-card"><i class="fas fa-drafting-compass"></i><h4>TopSolid</h4><p>Intermediate Level</p></div>
+                    </a>
+                    <a href="https://www.linkedin.com/posts/activity-7417523904161894400-Pn53?utm_source=share&utm_medium=member_desktop&rcm=ACoAADAzi7IBXTDuEKQF8GRia8GnqvgCQbm0S9s" target="_blank" class="skill-card-link">
+                        <div class="skill-card"><i class="fas fa-drafting-compass"></i><h4>SketchUp</h4><p>Basic Level</p></div>
+                    </a>
+                    <a href="https://www.linkedin.com/posts/activity-7363104956670787584-0qzp?utm_source=share&utm_medium=member_desktop&rcm=ACoAADAzi7IBXTDuEKQF8GRia8GnqvgCQbm0S9s" target="_blank" class="skill-card-link">
+                        <div class="skill-card"><i class="fas fa-drafting-compass"></i><h4>Siemens NX</h4><p>Basic Level</p></div>
+                    </a>
+                    <a href="https://encurtador.com.br/r6LQF" target="_blank" class="skill-card-link">
+                        <div class="skill-card"><i class="fas fa-drafting-compass"></i><h4>SolidWorks</h4><p>Basic Level</p></div>
+                    </a>
+                    <div class="skill-card"><i class="fas fa-drafting-compass"></i><h4>AutoCAD</h4><p>Beginner</p></div>
+                    <div class="skill-card"><i class="fas fa-drafting-compass"></i><h4>EasyStone</h4><p>Intermediate Level</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Remote & Collaboration Tools -->
+    <section id="productivity" class="skills-section">
+        <div class="container">
+            <h2 class="section-title">Remote & Collaboration Tools</h2>
+            <div class="skills-category">
+                <div class="skills-grid">
+                    <div class="skill-card"><i class="fab fa-trello"></i><h4>Trello</h4></div>
+                    <div class="skill-card"><i class="fab fa-slack"></i><h4>Slack</h4></div>
+                    <div class="skill-card"><i class="fas fa-clipboard-list"></i><h4>Notion</h4></div>
+                    <div class="skill-card"><i class="fas fa-comments"></i><h4>Microsoft Teams</h4></div>
+                    <div class="skill-card"><i class="fas fa-comments"></i><h4>TeamViewer</h4></div>
+                    <div class="skill-card"><i class="fas fa-comments"></i><h4>Zoom</h4></div>
+                    <div class="skill-card"><i class="fas fa-comments"></i><h4>Google Meet</h4></div>
+                    <div class="skill-card"><i class="fab fa-google"></i><h4>Google Workspace</h4></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Languages -->
+    <section id="languages" class="skills-section">
+        <div class="container">
+            <h2 class="section-title">Languages</h2>
+            <div class="skills-category">
+                <div class="skills-grid">
+                    <div class="skill-card"><i class="fas fa-language"></i><h4>Português</h4><p>Native speaker</p></div>
+                    <div class="skill-card"><i class="fas fa-language"></i><h4>Inglês</h4><p>Nível B2</p></div>
+                    <div class="skill-card"><i class="fas fa-language"></i><h4>Espanhol</h4><p>Nível C1</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ALTERAÇÃO 2: Secção Contact Form adicionada -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="contact-subtitle">Have a project in mind or just want to say hello? Drop me a message.</p>
+            <div class="contact-form-wrapper">
+                <form class="contact-form" action="https://formspree.io/f/mlgzaond" method="POST" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name *</label>
+                        <input type="text" id="name" name="name" placeholder="Your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject *</label>
+                        <input type="text" id="subject" name="subject" placeholder="What is this about?">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Your message..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary contact-submit">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                    <p class="form-success" id="formSuccess" style="display:none;">
+                        <i class="fas fa-check-circle"></i> Message sent! I'll get back to you soon.
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-photo"><img src="logo-oaj.png" alt="Foto Osni Alves"></div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 <a href="#home">Osni Alves</a>. All rights reserved.</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script>
+    // Lottie Animation
+    document.addEventListener('DOMContentLoaded', function () {
+        lottie.loadAnimation({
+            container: document.getElementById('lottie-animation'),
+            renderer: 'svg',
+            loop: true,
+            autoplay: true,
+            path: 'https://lottie.host/3964f8ee-4bc9-4580-a1f5-d96bc86c8e1f/lFRNwl43J1.json'
+        });
+    });
+
+    // Theme Toggle
+    const themeToggleBtn = document.getElementById('theme-toggle-btn');
+    const htmlElement = document.documentElement;
+
+    const currentTheme = localStorage.getItem('theme') || 'light';
+    htmlElement.setAttribute('data-theme', currentTheme);
+
+    themeToggleBtn.addEventListener('click', () => {
+        const currentTheme = htmlElement.getAttribute('data-theme');
+        const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+        htmlElement.setAttribute('data-theme', newTheme);
+        localStorage.setItem('theme', newTheme);
+    });
+
+    // Menu Mobile Toggle
+    const menuToggleBtn = document.getElementById('menu-toggle-btn');
+    const nav = document.querySelector('nav');
+
+    menuToggleBtn.addEventListener('click', () => {
+        nav.classList.toggle('active');
+        menuToggleBtn.classList.toggle('active');
+    });
+
+    const navLinks = document.querySelectorAll('nav ul li a');
+    navLinks.forEach(link => {
+        link.addEventListener('click', () => {
+            nav.classList.remove('active');
+            menuToggleBtn.classList.remove('active');
+        });
+    });
+
+    // Header scroll effect
+    window.addEventListener('scroll', () => {
+        const header = document.querySelector('header');
+        if (window.scrollY > 50) {
+            header.style.boxShadow = '0 4px 20px rgba(0, 0, 0, 0.15)';
+        } else {
+            header.style.boxShadow = '0 2px 10px rgba(0, 0, 0, 0.1)';
+        }
+    });
+
+    // Contact Form with Formspree
+    const contactForm = document.getElementById('contactForm');
+    if (contactForm) {
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const btn = contactForm.querySelector('.contact-submit');
+            btn.disabled = true;
+            btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+
+            fetch(contactForm.action, {
+                method: 'POST',
+                body: new FormData(contactForm),
+                headers: { 'Accept': 'application/json' }
+            })
+            .then(function(response) {
+                if (response.ok) {
+                    contactForm.reset();
+                    document.getElementById('formSuccess').style.display = 'block';
+                    setTimeout(function() {
+                        document.getElementById('formSuccess').style.display = 'none';
+                    }, 5000);
+                }
+                btn.disabled = false;
+                btn.innerHTML = '<i class="fas fa-paper-plane"></i> Send Message';
+            })
+            .catch(function() {
+                btn.disabled = false;
+                btn.innerHTML = '<i class="fas fa-paper-plane"></i> Send Message';
+            });
+        });
+    }
+</script>
+
+</body>
+</html>

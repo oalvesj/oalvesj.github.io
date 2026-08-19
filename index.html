@@ -1,451 +1,380 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="en" data-theme="dark" data-lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Osni Alves - Portfólio</title>
-    <link rel="icon" type="image/png" href="logo-oaj.png">
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.10.2/lottie.min.js"></script>
-    <style>
-        /* Garante o cursor "mãozinha" nos cards que têm link */
-        .skill-card-link,
-        .skill-card-link .skill-card,
-        a.skill-card {
-            cursor: pointer;
-        }
-    </style>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Osni Alves — Full Stack Developer</title>
+<meta name="description" content="Full stack developer building the systems organisations actually run on — records, workflows and integrations with software that predates the browser. PHP, SQL Server and JavaScript, in production, every day." />
+<meta name="author" content="Osni Alves" />
+<meta name="theme-color" content="#F26210" />
+<link rel="canonical" href="https://oalvesj.github.io/" />
+<link rel="icon" type="image/png" href="logo-oaj.png" />
+<link rel="apple-touch-icon" href="logo-oaj.png" />
+
+<!-- Open Graph / social -->
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://oalvesj.github.io/" />
+<meta property="og:title" content="Osni Alves — Full Stack Developer" />
+<meta property="og:description" content="Software that holds up in the real world, on a real Tuesday. PHP, SQL Server and JavaScript, in production, every day." />
+<meta property="og:image" content="https://oalvesj.github.io/oaj_site_14.webp" />
+<meta property="og:locale" content="en_GB" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Osni Alves — Full Stack Developer" />
+<meta name="twitter:description" content="Software that holds up in the real world, on a real Tuesday." />
+<meta name="twitter:image" content="https://oalvesj.github.io/oaj_site_14.webp" />
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Source+Sans+3:wght@300;400;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+<link rel="stylesheet" href="styles.css" />
+
+<!-- Applies the saved theme/language before first paint, so the page never flashes. -->
+<script>
+  (function () {
+    var root = document.documentElement, t = null, l = null;
+    try {
+      t = localStorage.getItem("oaj-theme-v3");
+      l = localStorage.getItem("oaj-lang-v3");
+    } catch (e) {}
+    if (!l) l = (navigator.language || "en").toLowerCase().indexOf("pt") === 0 ? "pt" : "en";
+    root.setAttribute("data-theme", t === "light" ? "light" : "dark");
+    root.setAttribute("data-lang", l === "pt" ? "pt" : "en");
+    root.setAttribute("lang", l === "pt" ? "pt" : "en");
+  })();
+</script>
 </head>
+
 <body>
 
-<header>
-    <div class="container">
-        <div class="logo">
-            <a href="#home"><img src="logo-oaj.png" alt="Logo Osni Alves"></a>
-        </div>
-        <nav>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#sobre">About</a></li>
-                <li><a href="#linguagens">Full Stack</a></li>
-                <li><a href="#vibe-coding">Vibe Coding</a></li>
-                <li><a href="#environment">DevOps</a></li>
-                <li><a href="#design-audiovisual">Multimedia</a></li>
-                <!-- ALTERAÇÃO 1: Link aponta para secção de contacto no próprio site -->
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-        <div class="social-links">
-            <a href="https://www.linkedin.com/in/osni-a-8429b01a6/" target="_blank"><i class="fab fa-linkedin"></i></a>
-            <a href="https://github.com/oalvesj" target="_blank"><i class="fab fa-github"></i></a>
-            <a href="https://www.behance.net/osnialves" target="_blank"><i class="fab fa-behance"></i></a>
-        </div>
-        <div class="theme-toggle">
-            <button id="theme-toggle-btn">
-                <i class="fas fa-sun"></i>
-                <i class="fas fa-moon"></i>
-            </button>
-        </div>
-        <div class="menu-toggle">
-            <button id="menu-toggle-btn">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-        </div>
+<a class="skip-link" href="#top"><span data-l="en">Skip to content</span><span data-l="pt">Saltar para o conteúdo</span></a>
+
+<!-- ============================= HEADER ============================= -->
+<header class="site-header">
+  <div class="header-inner">
+
+    <a class="brand" href="#top">
+      <img class="brand-logo" src="logo-oaj.png" alt="Osni Alves" width="42" height="42" />
+      <span class="brand-text">
+        <span class="brand-name">Osni Alves</span>
+        <span class="brand-role hide-mobile">Full stack developer</span>
+      </span>
+    </a>
+
+    <button class="menu-toggle only-mobile" id="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu">☰</button>
+
+    <nav class="nav hide-mobile" aria-label="Primary">
+      <a class="nav-link" href="#approach"><span data-l="en">Approach</span><span data-l="pt">Método</span></a>
+      <a class="nav-link" href="#stack">Stack</a>
+      <a class="nav-link" href="#about"><span data-l="en">About</span><span data-l="pt">Sobre</span></a>
+    </nav>
+
+    <div class="social hide-mobile">
+      <a href="https://www.linkedin.com/in/osni-a-8429b01a6/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+      <a href="https://github.com/oalvesj" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+      <a href="https://www.behance.net/osnialves" target="_blank" rel="noopener" aria-label="Behance"><i class="fab fa-behance" aria-hidden="true"></i></a>
     </div>
+
+    <div class="header-actions hide-mobile">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button class="lang-btn" type="button" data-set-lang="en" aria-label="English">EN</button>
+        <button class="lang-btn" type="button" data-set-lang="pt" aria-label="Português">PT</button>
+      </div>
+      <button class="theme-toggle" type="button" data-toggle-theme aria-label="Toggle color theme">☾</button>
+      <a class="btn btn-accent btn-sm" href="#contact"><span data-l="en">Get in touch</span><span data-l="pt">Fale comigo</span></a>
+    </div>
+  </div>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <a class="mobile-link" href="#approach" data-close-menu><span data-l="en">Approach</span><span data-l="pt">Método</span></a>
+    <a class="mobile-link" href="#stack" data-close-menu>Stack</a>
+    <a class="mobile-link" href="#about" data-close-menu><span data-l="en">About</span><span data-l="pt">Sobre</span></a>
+
+    <div class="mobile-row">
+      <div class="mobile-social">
+        <a href="https://www.linkedin.com/in/osni-a-8429b01a6/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+        <a href="https://github.com/oalvesj" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+        <a href="https://www.behance.net/osnialves" target="_blank" rel="noopener" aria-label="Behance"><i class="fab fa-behance" aria-hidden="true"></i></a>
+      </div>
+      <div class="mobile-controls">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button class="lang-btn" type="button" data-set-lang="en" aria-label="English">EN</button>
+          <button class="lang-btn" type="button" data-set-lang="pt" aria-label="Português">PT</button>
+        </div>
+        <button class="theme-toggle theme-toggle-lg" type="button" data-toggle-theme aria-label="Toggle color theme">☾</button>
+      </div>
+    </div>
+
+    <a class="btn btn-accent mobile-cta" href="#contact" data-close-menu><span data-l="en">Get in touch</span><span data-l="pt">Fale comigo</span></a>
+  </div>
 </header>
 
-<!-- Seção Home -->
-<section id="home" class="hero-section">
-    <div class="container hero-flex">
-        <div class="hero-content">
-            <h1>Hello, I am <span>Osni Alves</span></h1>
-            <h2>Welcome to my page.</h2>
-            <p>It's a pleasure to have you here.</p>
-            <div class="hero-buttons">
-                <div class="button-row">
-                    <a href="https://lnkd.in/p/d_hCFJaw" class="btn btn-primary" target="_blank">Full Stack</a>
-                    <a href="https://lnkd.in/p/drYASYjf" class="btn btn-secondary" target="_blank">Multimedia</a>
-                </div>
-                <div class="button-row">
-                    <a href="https://lnkd.in/p/dtZPv5Np" class="btn btn-primary" target="_blank">Business Journalist</a>
-                </div>
-            </div>
-        </div>
-            <div class="hero-animation">
-                <div id="lottie-animation" style="width: 350px; height: 350px;"></div>
-            </div>
-        </div>
-    </section>
+<main>
 
-    <!-- Seção About -->
-    <section id="sobre" class="about-section">
-        <div class="container about-flex">
-            <div class="about-image">
-                <img src="oaj_site_14.webp" alt="Osni Alves">
-            </div>
-            <div class="about-text">
-        <h2 class="section-title">About</h2>
-            <h3>Versatility</h3>
-            <p>I'm a tech professional with a strong analytical background — and my career path reflects that combination.
-            Since January 2026, I've been working as a Full Stack Web Developer at a European health tech company, building and maintaining software used by medical clinics. My stack is centered on PHP, SQL Server, and JavaScript. Beyond writing code, my role involves understanding clinical workflows, translating business requirements into technical solutions — from patient records to tablet-based digital signature processes — and integrating with legacy desktop systems. I also incorporate AI-assisted development into my engineering routine to accelerate delivery.</p>
-            <p>I'm currently completing two Technological Specialization Courses (CETs) in Portugal — IT Programming and Multimedia.</p>
-            </div>
+<!-- ============================= HERO ============================= -->
+<section class="hero" id="top">
+  <div class="hero-inner container">
+    <div class="hero-copy">
+      <div class="kicker">
+        <span class="kicker-rule" aria-hidden="true"></span>
+        <span class="kicker-text" data-l="en">Full Stack Development · DevOps · Multimedia</span>
+        <span class="kicker-text" data-l="pt">Full Stack Development · DevOps · Multimédia</span>
+      </div>
+
+      <h1 class="hero-title" data-l="en">Software that holds up<br />in the <em>real</em> world,<br />on a real Tuesday.</h1>
+      <h1 class="hero-title" data-l="pt">Software que aguenta<br />o mundo <em>real</em>,<br />numa terça qualquer.</h1>
+
+      <p class="hero-lead" data-l="en">I'm a full stack developer building the systems organisations actually run on — records, workflows, and integrations with software that predates the browser. PHP, SQL Server and JavaScript, in production, every day.</p>
+      <p class="hero-lead" data-l="pt">Sou desenvolvedor full stack e construo os sistemas em que as organizações realmente se apoiam — registos, fluxos de trabalho e integrações com software anterior ao browser. PHP, SQL Server e JavaScript, em produção, todos os dias.</p>
+
+      <div class="hero-actions">
+        <a class="btn btn-accent" href="#approach"><span data-l="en">How I work</span><span data-l="pt">Como eu trabalho</span></a>
+        <a class="btn btn-outline" href="#contact"><span data-l="en">Start a conversation →</span><span data-l="pt">Iniciar uma conversa →</span></a>
+      </div>
     </div>
-    </section>
 
-    <!-- Full Stack Development -->
-    <!-- Full Stack Development -->
-<section id="linguagens" class="skills-section">
-    <div class="container">
-        <h2 class="section-title">Full Stack Development</h2>
-
-        <!-- Web Foundations -->
-        <div class="skills-category">
-            <h3>Web Foundations</h3>
-            <div class="skills-grid">
-                <div class="skill-card"><i class="fab fa-html5"></i><h4>HTML</h4></div>
-                <!-- LINK CSS -->
-                <a href="https://www.linkedin.com/in/osni-a-8429b01a6/overlay/Certifications/1039184975/treasury/?profileId=ACoAADAzi7IBXTDuEKQF8GRia8GnqvgCQbm0S9s" target="_blank" class="skill-card-link">
-                    <div class="skill-card"><i class="fab fa-css3-alt"></i><h4>CSS</h4></div>
-                </a>
-                <div class="skill-card"><i class="fab fa-bootstrap"></i><h4>Bootstrap</h4></div>
-            </div>
-        </div>
-
-        <!-- JavaScript Ecosystem -->
-<div class="skills-category">
-    <h3>JavaScript Ecosystem</h3>
-    <div class="skills-grid">
-        <div class="skill-card"><i class="fab fa-js"></i><h4>JavaScript</h4></div>
-        <div class="skill-card"><i class="fab fa-js-square"></i><h4>TypeScript</h4></div>
-        <div class="skill-card"><i class="fab fa-js"></i><h4>jQuery</h4></div>
-        <div class="skill-card"><i class="fab fa-react"></i><h4>React</h4></div>
-        <div class="skill-card"><i class="fab fa-react"></i><h4>Next.JS</h4></div>
-        <div class="skill-card"><i class="fab fa-node-js"></i><h4>Node.JS</h4></div>
-        <div class="skill-card"><i class="fas fa-server"></i><h4>Express</h4></div>
-        <div class="skill-card"><i class="fas fa-bolt"></i><h4>Fastify</h4></div>
-        <div class="skill-card"><i class="fas fa-sync-alt"></i><h4>Ajax</h4></div>
-        <div class="skill-card"><i class="fas fa-file-code"></i><h4>JSON</h4></div>
+    <div class="hero-visual">
+      <div id="lottie-hero" class="hero-lottie" role="img" aria-label="Animated illustration"></div>
     </div>
-</div>
-        <!-- PHP Ecosystem -->
-        <div class="skills-category">
-            <h3>PHP Ecosystem</h3>
-            <div class="skills-grid">
-                <div class="skill-card"><i class="fab fa-php"></i><h4>PHP</h4></div>
-                <div class="skill-card"><i class="fab fa-laravel"></i><h4>Laravel</h4></div>
-                <div class="skill-card"><i class="fas fa-database"></i><h4>PDO</h4></div>
-                <div class="skill-card"><i class="fas fa-box"></i><h4>Composer</h4></div>
-            </div>
-        </div>
-
-        <!-- Python Ecosystem -->
-        <div class="skills-category">
-            <h3>Python Ecosystem</h3>
-            <div class="skills-grid">
-                <!-- LINK PYTHON -->
-                <a href="https://www.linkedin.com/in/osni-a-8429b01a6/overlay/Certifications/1766366299/treasury/?profileId=ACoAADAzi7IBXTDuEKQF8GRia8GnqvgCQbm0S9s" target="_blank" class="skill-card-link">
-                    <div class="skill-card"><i class="fab fa-python"></i><h4>Python</h4></div>
-                </a>
-                <div class="skill-card"><i class="fas fa-leaf"></i><h4>Django</h4></div>
-                <div class="skill-card"><i class="fas fa-bolt"></i><h4>FastAPI</h4></div>
-                <!-- LINK FLASK (framework web Python, colocado junto dos outros frameworks) -->
-                <a href="https://www.linkedin.com/in/osni-a-8429b01a6/overlay/Certifications/1038439918/treasury/?profileId=ACoAADAzi7IBXTDuEKQF8GRia8GnqvgCQbm0S9s" target="_blank" class="skill-card-link">
-                    <div class="skill-card"><i class="fas fa-flask"></i><h4>Flask</h4></div>
-                </a>
-                <div class="skill-card"><i class="fas fa-calculator"></i><h4>NumPy</h4></div>
-                <div class="skill-card"><i class="fas fa-table"></i><h4>Pandas</h4></div>
-                <div class="skill-card"><i class="fas fa-chart-line"></i><h4>Matplotlib</h4></div>
-                <div class="skill-card"><i class="fas fa-draw-polygon"></i><h4>Turtle</h4></div>
-                <div class="skill-card"><i class="fas fa-gamepad"></i><h4>Pygame</h4></div>
-            </div>
-        </div>
-
-        <!-- Databases -->
-        <!-- Databases -->
-<div class="skills-category">
-    <h3>Databases</h3>
-    <div class="skills-grid">
-        <div class="skill-card"><i class="fas fa-database"></i><h4>SQL Server</h4></div>
-        <div class="skill-card"><i class="fas fa-database"></i><h4>MySQL</h4></div>
-        <div class="skill-card"><i class="fas fa-database"></i><h4>SQLite3</h4></div>
-        <div class="skill-card"><i class="fas fa-database"></i><h4>PostgreSQL</h4></div>
-        <div class="skill-card"><i class="fas fa-layer-group"></i><h4>Prisma</h4></div>
-    </div>
-</div>
-    </div>
+  </div>
 </section>
 
-    <!-- Vibe Coding -->
-    <section id="vibe-coding" class="skills-section">
-        <div class="container">
-            <h2 class="section-title">Vibe Coding</h2>
-            <div class="skills-category">
-                <h3>AI-Assisted Development & Low Code</h3>
-                <div class="skills-grid">
-                    <a href="https://www.linkedin.com/posts/activity-7431443918375874560-0fWS?utm_source=share&utm_medium=member_desktop&rcm=ACoAADAzi7IBXTDuEKQF8GRia8GnqvgCQbm0S9s" target="_blank" class="skill-card-link">
-                        <div class="skill-card"><i class="fab fa-wordpress"></i><h4>WordPress</h4></div>
-                    </a>
-                    <div class="skill-card"><i class="fas fa-puzzle-piece"></i><h4>Elementor</h4></div>
-                    <div class="skill-card"><i class="fab fa-wordpress"></i><h4>WooCommerce</h4></div>
-                    <div class="skill-card"><i class="fas fa-robot"></i><h4>Claude AI</h4></div>
-                    <div class="skill-card"><i class="fas fa-robot"></i><h4>ChatGPT</h4></div>
-                    <div class="skill-card"><i class="fas fa-robot"></i><h4>Manus AI</h4></div>
-                    <div class="skill-card"><i class="fas fa-robot"></i><h4>Gemini</h4></div>
-                    <div class="skill-card"><i class="fas fa-code"></i><h4>Cursor</h4></div>
-                    <div class="skill-card"><i class="fas fa-project-diagram"></i><h4>n8n</h4></div>
-                    <div class="skill-card"><i class="fas fa-bolt"></i><h4>Zapier</h4></div>
-                </div>
-            </div>
-        </div>
-    </section>
+<!-- ============================= MARQUEE ============================= -->
+<section class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>PHP</span><span class="sep">/</span>
+    <span>SQL Server</span><span class="sep">/</span>
+    <span>JavaScript</span><span class="sep">/</span>
+    <span>TypeScript</span><span class="sep">/</span>
+    <span>Laravel</span><span class="sep">/</span>
+    <span>React</span><span class="sep">/</span>
+    <span>Node.js</span><span class="sep">/</span>
+    <span>Python</span><span class="sep">/</span>
+    <span>Docker</span><span class="sep">/</span>
+    <span>Legacy</span><span class="sep">/</span>
+    <span>PHP</span><span class="sep">/</span>
+    <span>SQL Server</span><span class="sep">/</span>
+    <span>JavaScript</span><span class="sep">/</span>
+    <span>TypeScript</span><span class="sep">/</span>
+    <span>Laravel</span><span class="sep">/</span>
+    <span>React</span><span class="sep">/</span>
+    <span>Node.js</span><span class="sep">/</span>
+    <span>Python</span><span class="sep">/</span>
+    <span>Docker</span><span class="sep">/</span>
+    <span>Legacy</span><span class="sep">/</span>
+  </div>
+</section>
 
-    <!-- Development Environment -->
-    <section id="environment" class="skills-section">
-        <div class="container">
-            <h2 class="section-title">DevOps & Tooling</h2>
-            <div class="skills-category">
-                <h3>Tools</h3>
-                <div class="skills-grid">
-                    <!-- LINK GIT -->
-                    <a href="https://www.linkedin.com/in/osni-a-8429b01a6/overlay/Certifications/1766886061/treasury/?profileId=ACoAADAzi7IBXTDuEKQF8GRia8GnqvgCQbm0S9s" target="_blank" class="skill-card-link">
-                        <div class="skill-card"><i class="fab fa-git-alt"></i><h4>Git</h4></div>
-                    </a>
-                    <div class="skill-card"><i class="fab fa-github"></i><h4>GitHub</h4></div>
-                    <div class="skill-card"><i class="fas fa-upload"></i><h4>FileZilla</h4></div>
-                    <div class="skill-card"><i class="fab fa-linux"></i><h4>Linux</h4></div>
-                    <div class="skill-card"><i class="fas fa-terminal"></i><h4>PowerShell</h4></div>
-                    <div class="skill-card"><i class="fas fa-code"></i><h4>VS Code</h4></div>
-                    <div class="skill-card"><i class="fab fa-microsoft"></i><h4>Visual Studio</h4></div>
-                    <div class="skill-card"><i class="fas fa-server"></i><h4>Laragon</h4></div>
-                    <div class="skill-card"><i class="fas fa-globe"></i><h4>IIS</h4></div>
-                    <div class="skill-card"><i class="fab fa-docker"></i><h4>Docker</h4></div>
-                    <div class="skill-card"><i class="fas fa-book"></i><h4>Jupyter Notebook</h4></div>
-                    <div class="skill-card"><i class="fab fa-google"></i><h4>Google Colab</h4></div>
-                </div>
-            </div>
-        </div>
-    </section>
+<!-- ============================= APPROACH ============================= -->
+<section class="section container" id="approach">
+  <span class="eyebrow" data-l="en">01 — Approach</span>
+  <span class="eyebrow" data-l="pt">01 — Método</span>
 
-    <!-- Design & Audiovisual -->
-    <section id="design-audiovisual" class="skills-section">
-        <div class="container">
-            <h2 class="section-title">Design & Audiovisual</h2>
-            <div class="skills-category">
-                <div class="skills-grid">
-                    <div class="skill-card"><i class="fas fa-pencil-alt"></i><h4>Illustrator</h4></div>
-                    <a href="https://www.linkedin.com/feed/update/urn:li:activity:7441810053935955968/" target="_blank" class="skill-card">
-                    <i class="fas fa-paint-brush"></i>
-                    <h4>Photoshop</h4></a>
-                    <div class="skill-card"><i class="fas fa-file-alt"></i><h4>InDesign</h4></div>
-                    <div class="skill-card"><i class="fas fa-camera-retro"></i><h4>Lightroom</h4></div>
-                    <div class="skill-card"><i class="fas fa-film"></i><h4>Premiere</h4></div>
-                    <div class="skill-card"><i class="fas fa-vector-square"></i><h4>Inkscape</h4></div>
-                    <div class="skill-card"><i class="fab fa-figma"></i><h4>Figma</h4></div>
-                    <div class="skill-card"><i class="fas fa-envelope"></i><h4>MailChimp</h4></div>
-                    <div class="skill-card"><i class="fas fa-cube"></i><h4>Blender</h4></div>
-                    <div class="skill-card"><i class="fas fa-film"></i><h4>DaVinci Resolve</h4></div>
-                    <div class="skill-card"><i class="fas fa-cut"></i><h4>CapCut</h4></div>
-                    <div class="skill-card"><i class="fas fa-palette"></i><h4>Krita</h4></div>
-                    <div class="skill-card"><i class="fas fa-horse"></i><h4>Cavalry</h4></div>
-                    <div class="skill-card"><i class="fas fa-swatchbook"></i><h4>Canva</h4></div>
-                </div>
-            </div>
-        </div>
-    </section>
+  <h2 class="section-title tight" data-l="en">How I get from a vague request to something in production.</h2>
+  <h2 class="section-title tight" data-l="pt">Como saio de um pedido vago para algo em produção.</h2>
 
-    <!-- CAD/CAM/CNC -->
-    <section id="cad-cam-cnc" class="skills-section">
-        <div class="container">
-            <h2 class="section-title">CAD/CAM/CNC</h2>
-            <div class="skills-category">
-                <div class="skills-grid">
-                    <a href="https://lnkd.in/p/dZmuuJYW" target="_blank" class="skill-card-link">
-                        <div class="skill-card"><i class="fas fa-drafting-compass"></i><h4>TopSolid</h4><p>Intermediate Level</p></div>
-                    </a>
-                    <a href="https://www.linkedin.com/posts/activity-7417523904161894400-Pn53?utm_source=share&utm_medium=member_desktop&rcm=ACoAADAzi7IBXTDuEKQF8GRia8GnqvgCQbm0S9s" target="_blank" class="skill-card-link">
-                        <div class="skill-card"><i class="fas fa-drafting-compass"></i><h4>SketchUp</h4><p>Basic Level</p></div>
-                    </a>
-                    <a href="https://www.linkedin.com/posts/activity-7363104956670787584-0qzp?utm_source=share&utm_medium=member_desktop&rcm=ACoAADAzi7IBXTDuEKQF8GRia8GnqvgCQbm0S9s" target="_blank" class="skill-card-link">
-                        <div class="skill-card"><i class="fas fa-drafting-compass"></i><h4>Siemens NX</h4><p>Basic Level</p></div>
-                    </a>
-                    <a href="https://encurtador.com.br/r6LQF" target="_blank" class="skill-card-link">
-                        <div class="skill-card"><i class="fas fa-drafting-compass"></i><h4>SolidWorks</h4><p>Basic Level</p></div>
-                    </a>
-                    <div class="skill-card"><i class="fas fa-drafting-compass"></i><h4>AutoCAD</h4><p>Beginner</p></div>
-                    <div class="skill-card"><i class="fas fa-drafting-compass"></i><h4>EasyStone</h4><p>Intermediate Level</p></div>
-                </div>
-            </div>
-        </div>
-    </section>
+  <div class="steps">
+    <div class="step">
+      <div class="step-num">01</div>
+      <h3 data-l="en">Ask until it's actually clear</h3>
+      <h3 data-l="pt">Perguntar até ficar mesmo claro</h3>
+      <p data-l="en">Years of interviewing people for a living taught me that the first version of a requirement is never the real one. I sit with the people doing the work before I open the editor.</p>
+      <p data-l="pt">Anos a entrevistar pessoas ensinaram-me que a primeira versão de um requisito nunca é a verdadeira. Sento-me com quem faz o trabalho antes de abrir o editor.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">02</div>
+      <h3 data-l="en">Build the smallest honest version</h3>
+      <h3 data-l="pt">Construir a menor versão honesta</h3>
+      <p data-l="en">Ship something narrow that genuinely works, watch it meet reality, then widen it. AI-assisted tooling speeds up the typing — it doesn't replace reading the diff.</p>
+      <p data-l="pt">Entregar algo estreito que funcione de verdade, ver como se comporta na realidade, e só depois alargar. As ferramentas com IA aceleram a escrita — não substituem ler o diff.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">03</div>
+      <h3 data-l="en">Respect the boring parts</h3>
+      <h3 data-l="pt">Respeitar as partes chatas</h3>
+      <p data-l="en">Data integrity, legacy edge cases, handovers that don't break at 8am. In systems people depend on, the unglamorous details are the whole job.</p>
+      <p data-l="pt">Integridade de dados, casos-limite do legado, passagens de turno que não rebentam às 8 da manhã. Em sistemas de que as pessoas dependem, os detalhes sem glamour são o trabalho todo.</p>
+    </div>
+  </div>
+</section>
 
-    <!-- Remote & Collaboration Tools -->
-    <section id="productivity" class="skills-section">
-        <div class="container">
-            <h2 class="section-title">Remote & Collaboration Tools</h2>
-            <div class="skills-category">
-                <div class="skills-grid">
-                    <div class="skill-card"><i class="fab fa-trello"></i><h4>Trello</h4></div>
-                    <div class="skill-card"><i class="fab fa-slack"></i><h4>Slack</h4></div>
-                    <div class="skill-card"><i class="fas fa-clipboard-list"></i><h4>Notion</h4></div>
-                    <div class="skill-card"><i class="fas fa-comments"></i><h4>Microsoft Teams</h4></div>
-                    <div class="skill-card"><i class="fas fa-comments"></i><h4>TeamViewer</h4></div>
-                    <div class="skill-card"><i class="fas fa-comments"></i><h4>Zoom</h4></div>
-                    <div class="skill-card"><i class="fas fa-comments"></i><h4>Google Meet</h4></div>
-                    <div class="skill-card"><i class="fab fa-google"></i><h4>Google Workspace</h4></div>
-                </div>
-            </div>
-        </div>
-    </section>
+<!-- ============================= STACK ============================= -->
+<section class="section container" id="stack">
+  <span class="eyebrow">02 — Stack</span>
 
-    <!-- Languages -->
-    <section id="languages" class="skills-section">
-        <div class="container">
-            <h2 class="section-title">Languages</h2>
-            <div class="skills-category">
-                <div class="skills-grid">
-                    <div class="skill-card"><i class="fas fa-language"></i><h4>Português</h4><p>Native speaker</p></div>
-                    <div class="skill-card"><i class="fas fa-language"></i><h4>Inglês</h4><p>Nível B2</p></div>
-                    <div class="skill-card"><i class="fas fa-language"></i><h4>Espanhol</h4><p>Nível C1</p></div>
-                </div>
-            </div>
-        </div>
-    </section>
+  <h2 class="section-title narrow" data-l="en">What I use daily, and what I reach for.</h2>
+  <h2 class="section-title narrow" data-l="pt">O que uso todos os dias, e o que trago quando é preciso.</h2>
 
-    <!-- ALTERAÇÃO 2: Secção Contact Form adicionada -->
-    <section id="contact" class="contact-section">
-        <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
-            <p class="contact-subtitle">Have a project in mind or just want to say hello? Drop me a message.</p>
-            <div class="contact-form-wrapper">
-                <form class="contact-form" action="https://formspree.io/f/mlgzaond" method="POST" id="contactForm">
-                    <div class="form-group">
-                        <label for="name">Name *</label>
-                        <input type="text" id="name" name="name" placeholder="Your name" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="email">Email *</label>
-                        <input type="email" id="email" name="email" placeholder="your@email.com" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="subject">Subject *</label>
-                        <input type="text" id="subject" name="subject" placeholder="What is this about?">
-                    </div>
-                    <div class="form-group">
-                        <label for="message">Message *</label>
-                        <textarea id="message" name="message" rows="5" placeholder="Your message..." required></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary contact-submit">
-                        <i class="fas fa-paper-plane"></i> Send Message
-                    </button>
-                    <p class="form-success" id="formSuccess" style="display:none;">
-                        <i class="fas fa-check-circle"></i> Message sent! I'll get back to you soon.
-                    </p>
-                </form>
-            </div>
-        </div>
-    </section>
+  <p class="section-lead" data-l="en">Not every tool deserves the same weight on a page. These four carry the work.</p>
+  <p class="section-lead" data-l="pt">Nem toda a ferramenta merece o mesmo peso numa página. Estas quatro carregam o trabalho.</p>
+
+  <div class="pillars">
+    <div class="pillar">
+      <div class="pillar-name">PHP</div>
+      <div class="pillar-desc" data-l="en">Laravel, PDO, Composer — the backbone of everything I ship</div>
+      <div class="pillar-desc" data-l="pt">Laravel, PDO, Composer — a espinha dorsal do que entrego</div>
+    </div>
+    <div class="pillar">
+      <div class="pillar-name">SQL Server</div>
+      <div class="pillar-desc" data-l="en">Queries, stored procedures, migrations under real load</div>
+      <div class="pillar-desc" data-l="pt">Queries, stored procedures e migrações com carga real</div>
+    </div>
+    <div class="pillar">
+      <div class="pillar-name">JavaScript</div>
+      <div class="pillar-desc" data-l="en">TypeScript, React, Node.js across front and back</div>
+      <div class="pillar-desc" data-l="pt">TypeScript, React e Node.js do front ao back</div>
+    </div>
+    <div class="pillar">
+      <div class="pillar-name">Python</div>
+      <div class="pillar-desc" data-l="en">Flask, FastAPI, Pandas for tooling and data work</div>
+      <div class="pillar-desc" data-l="pt">Flask, FastAPI e Pandas para ferramentas e dados</div>
+    </div>
+  </div>
+
+  <div class="stack-table">
+    <div class="stack-row">
+      <div class="stack-label">Frontend</div>
+      <div class="stack-value">HTML · CSS · Bootstrap · jQuery · React · Next.js · Figma</div>
+    </div>
+    <div class="stack-row">
+      <div class="stack-label" data-l="en">Backend &amp; data</div>
+      <div class="stack-label" data-l="pt">Backend e dados</div>
+      <div class="stack-value">Laravel · Express · Fastify · Django · REST / JSON · MySQL · PostgreSQL · SQLite · Prisma</div>
+    </div>
+    <div class="stack-row">
+      <div class="stack-label" data-l="en">DevOps &amp; tooling</div>
+      <div class="stack-label" data-l="pt">DevOps e ferramentas</div>
+      <div class="stack-value">Git · GitHub · Docker · Linux · IIS · PowerShell · VS Code · Visual Studio · Laragon</div>
+    </div>
+    <div class="stack-row">
+      <div class="stack-label" data-l="en">AI-assisted dev</div>
+      <div class="stack-label" data-l="pt">Dev com IA</div>
+      <div class="stack-value">Claude · Cursor · ChatGPT · n8n · Zapier</div>
+    </div>
+    <div class="stack-row">
+      <div class="stack-label" data-l="en">Multimedia</div>
+      <div class="stack-label" data-l="pt">Multimédia</div>
+      <div class="stack-value">Photoshop · Illustrator · InDesign · Premiere</div>
+    </div>
+    <div class="stack-row">
+      <div class="stack-label">CAD / CAM</div>
+      <div class="stack-value">TopSolid'Wood · SketchUp · Blender · SolidWorks</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= ABOUT ============================= -->
+<section class="section container" id="about">
+  <span class="eyebrow" data-l="en">03 — About</span>
+  <span class="eyebrow" data-l="pt">03 — Sobre</span>
+
+  <div class="about-grid">
+    <div>
+      <img class="about-photo" src="oaj_site_14.webp" alt="Osni Alves" loading="lazy" />
+
+      <h2 class="section-title" data-l="en">I came to code from <em>journalism</em>. It shows.</h2>
+      <h2 class="section-title" data-l="pt">Cheguei ao código vindo do <em>jornalismo</em>. E isso nota-se.</h2>
+
+      <p class="about-p" data-l="en">For years my job was to understand something complicated and explain it to people who didn't have time for the complicated version. Now I do the same thing with business workflows — except the explanation ships.</p>
+      <p class="about-p" data-l="pt">Durante anos o meu trabalho foi perceber algo complicado e explicá-lo a quem não tinha tempo para a versão complicada. Hoje faço o mesmo com fluxos de negócio — só que a explicação entra em produção.</p>
+
+      <p class="about-p last" data-l="en">Based in Portugal, working inside a European product team and on my own projects in parallel. The visual side — motion, video, interface — comes from the same training, and it still ends up in the work.</p>
+      <p class="about-p last" data-l="pt">Sediado em Portugal, a trabalhar dentro de uma equipa de produto europeia e nos meus projetos em paralelo. O lado visual — motion, vídeo, interface — vem da mesma formação, e continua a aparecer no trabalho.</p>
+    </div>
+
+    <div class="notes">
+      <div class="note">
+        <h3 data-l="en">Domain over tooling</h3>
+        <h3 data-l="pt">Domínio acima da ferramenta</h3>
+        <p data-l="en">Whatever the sector, the software rewards whoever understands the operation behind it. I spend as much time in the workflow as in the codebase.</p>
+        <p data-l="pt">Seja qual for o setor, o software recompensa quem percebe a operação por trás dele. Passo tanto tempo no fluxo de trabalho como no código.</p>
+      </div>
+      <div class="note">
+        <h3 data-l="en">Comfortable with what nobody wants</h3>
+        <h3 data-l="pt">À vontade com o que ninguém quer</h3>
+        <p data-l="en">Legacy desktop systems, undocumented schemas, data that has to migrate without losing a single record. That's usually where I'm called in.</p>
+        <p data-l="pt">Sistemas desktop legados, esquemas sem documentação, dados que têm de migrar sem perder um único registo. É normalmente aí que me chamam.</p>
+      </div>
+      <div class="note">
+        <h3 data-l="en">Working languages</h3>
+        <h3 data-l="pt">Idiomas de trabalho</h3>
+        <p data-l="en">Portuguese as a native speaker. Spanish at C1 — comfortable in a meeting. English at B2 — I work, read and write in it every day; for dense negotiation I prefer to have it in writing.</p>
+        <p data-l="pt">Português como língua materna. Espanhol em C1 — à vontade numa reunião. Inglês em B2 — trabalho, leio e escrevo nele todos os dias; para negociação densa prefiro ter tudo por escrito.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= CONTACT ============================= -->
+<section class="section section-contact container" id="contact">
+  <div class="contact-card">
+    <div>
+      <span class="eyebrow" data-l="en">04 — Contact</span>
+      <span class="eyebrow" data-l="pt">04 — Contacto</span>
+
+      <h2 class="contact-title" data-l="en">Tell me what's <em>breaking</em>.</h2>
+      <h2 class="contact-title" data-l="pt">Diga-me o que está a <em>falhar</em>.</h2>
+
+      <p class="contact-lead" data-l="en">A system that needs rescuing, an integration nobody wants to touch, or a product that has outgrown the way it was built.</p>
+      <p class="contact-lead" data-l="pt">Um sistema que precisa de ser salvo, uma integração em que ninguém quer tocar, ou um produto que já não cabe na forma como foi construído.</p>
+
+      <div class="contact-links">
+        <a href="https://www.linkedin.com/in/osni-a-8429b01a6/" target="_blank" rel="noopener">linkedin.com/in/osni-a ↗</a>
+        <a href="https://github.com/oalvesj" target="_blank" rel="noopener">github.com/oalvesj ↗</a>
+        <a href="https://www.behance.net/osnialves" target="_blank" rel="noopener">behance.net/osnialves ↗</a>
+      </div>
+    </div>
+
+    <form class="contact-form" id="contact-form" action="https://formspree.io/f/mlgzaond" method="POST">
+      <div class="field">
+        <label for="cf-name"><span data-l="en">Name</span><span data-l="pt">Nome</span></label>
+        <input id="cf-name" name="name" type="text" required autocomplete="name" placeholder="Your name" />
+      </div>
+      <div class="field">
+        <label for="cf-email">Email</label>
+        <input id="cf-email" name="email" type="email" required autocomplete="email" placeholder="your@email.com" />
+      </div>
+      <div class="field">
+        <label for="cf-message"><span data-l="en">Message</span><span data-l="pt">Mensagem</span></label>
+        <textarea id="cf-message" name="message" rows="5" required placeholder="What are you working on?"></textarea>
+      </div>
+      <button class="btn btn-accent form-submit" id="cf-submit" type="submit">
+        <span class="label-idle"><span data-l="en">Send message</span><span data-l="pt">Enviar mensagem</span></span>
+        <span class="label-sent"><span data-l="en">Message sent ✓</span><span data-l="pt">Mensagem enviada ✓</span></span>
+      </button>
+      <p class="form-error" id="cf-error" hidden role="status">
+        <span data-l="en">Something went wrong. Please email me instead.</span>
+        <span data-l="pt">Algo correu mal. Envie-me antes um email.</span>
+      </p>
+    </form>
+  </div>
+</section>
+
 </main>
 
+<!-- ============================= FOOTER ============================= -->
 <footer class="site-footer">
-    <div class="container">
-        <div class="footer-content">
-            <div class="footer-photo"><img src="logo-oaj.png" alt="Foto Osni Alves"></div>
-            <div class="footer-bottom">
-                <p>&copy; 2026 <a href="#home">Osni Alves</a>. All rights reserved.</p>
-            </div>
-        </div>
+  <div class="footer-inner container">
+    <span class="footer-brand">
+      <img src="logo-oaj.png" alt="" width="30" height="30" loading="lazy" />
+      © 2026 Osni Alves
+    </span>
+    <div class="footer-links">
+      <a href="https://www.linkedin.com/in/osni-a-8429b01a6/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+      <a href="https://github.com/oalvesj" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+      <a href="https://www.behance.net/osnialves" target="_blank" rel="noopener" aria-label="Behance"><i class="fab fa-behance" aria-hidden="true"></i></a>
+      <a class="footer-top" href="#top"><span data-l="en">Back to top ↑</span><span data-l="pt">Voltar ao topo ↑</span></a>
     </div>
+  </div>
 </footer>
 
-<script>
-    // Lottie Animation
-    document.addEventListener('DOMContentLoaded', function () {
-        lottie.loadAnimation({
-            container: document.getElementById('lottie-animation'),
-            renderer: 'svg',
-            loop: true,
-            autoplay: true,
-            path: 'https://lottie.host/3964f8ee-4bc9-4580-a1f5-d96bc86c8e1f/lFRNwl43J1.json'
-        });
-    });
-
-    // Theme Toggle
-    const themeToggleBtn = document.getElementById('theme-toggle-btn');
-    const htmlElement = document.documentElement;
-
-    const currentTheme = localStorage.getItem('theme') || 'light';
-    htmlElement.setAttribute('data-theme', currentTheme);
-
-    themeToggleBtn.addEventListener('click', () => {
-        const currentTheme = htmlElement.getAttribute('data-theme');
-        const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
-        htmlElement.setAttribute('data-theme', newTheme);
-        localStorage.setItem('theme', newTheme);
-    });
-
-    // Menu Mobile Toggle
-    const menuToggleBtn = document.getElementById('menu-toggle-btn');
-    const nav = document.querySelector('nav');
-
-    menuToggleBtn.addEventListener('click', () => {
-        nav.classList.toggle('active');
-        menuToggleBtn.classList.toggle('active');
-    });
-
-    const navLinks = document.querySelectorAll('nav ul li a');
-    navLinks.forEach(link => {
-        link.addEventListener('click', () => {
-            nav.classList.remove('active');
-            menuToggleBtn.classList.remove('active');
-        });
-    });
-
-    // Header scroll effect
-    window.addEventListener('scroll', () => {
-        const header = document.querySelector('header');
-        if (window.scrollY > 50) {
-            header.style.boxShadow = '0 4px 20px rgba(0, 0, 0, 0.15)';
-        } else {
-            header.style.boxShadow = '0 2px 10px rgba(0, 0, 0, 0.1)';
-        }
-    });
-
-    // Contact Form with Formspree
-    const contactForm = document.getElementById('contactForm');
-    if (contactForm) {
-        contactForm.addEventListener('submit', function(e) {
-            e.preventDefault();
-            const btn = contactForm.querySelector('.contact-submit');
-            btn.disabled = true;
-            btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
-
-            fetch(contactForm.action, {
-                method: 'POST',
-                body: new FormData(contactForm),
-                headers: { 'Accept': 'application/json' }
-            })
-            .then(function(response) {
-                if (response.ok) {
-                    contactForm.reset();
-                    document.getElementById('formSuccess').style.display = 'block';
-                    setTimeout(function() {
-                        document.getElementById('formSuccess').style.display = 'none';
-                    }, 5000);
-                }
-                btn.disabled = false;
-                btn.innerHTML = '<i class="fas fa-paper-plane"></i> Send Message';
-            })
-            .catch(function() {
-                btn.disabled = false;
-                btn.innerHTML = '<i class="fas fa-paper-plane"></i> Send Message';
-            });
-        });
-    }
-</script>
-
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.10.2/lottie.min.js" defer></script>
+<script src="script.js" defer></script>
 </body>
 </html>
