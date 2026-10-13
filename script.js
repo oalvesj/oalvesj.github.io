@@ -12,7 +12,7 @@
   var STORE_LANG = "oaj-lang-v3";
 
   var LOTTIE_URL = "https://lottie.host/3964f8ee-4bc9-4580-a1f5-d96bc86c8e1f/lFRNwl43J1.json";
-  var FORM_ENDPOINT = "https://formspree.io/f/mlgzaond";
+  var FORM_ENDPOINT = "https://formspree.io/f/xkjoqgre";
 
   var PLACEHOLDERS = {
     en: { name: "Your name", message: "What are you working on?" },
